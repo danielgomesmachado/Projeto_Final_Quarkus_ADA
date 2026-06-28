@@ -1,5 +1,9 @@
 # API Bancária — Quarkus
 
+## Sobre
+
+Projeto final do curso de Java Backend pelo CaixaVerso
+
 ## Pré-requisitos
 - Java 21+
 - Maven
